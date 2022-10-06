@@ -139,4 +139,6 @@ public class RegisterRequest extends StringRequest {
 <details>
 <summary>Image</summary>
 
-![KakaoTalk_20221005_205616708_03](https://user-images.githubusercontent.com/93397687/194198388-d75b968c-00ec-4194-b232-238d55972967.jpg)
+<p>
+<img src = "https://user-images.githubusercontent.com/93397687/194198388-d75b968c-00ec-4194-b232-238d55972967.jpg" height = "680px" width = "300px")
+</p>
