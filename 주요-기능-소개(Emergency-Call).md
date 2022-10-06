@@ -1,7 +1,8 @@
 # ⌛ Emergency Call
 
 ## ✔ 응급 호출
-* 
+* 블루투스 페어링된 Arduino로부터 낙상 감지 시 설정해둔 시간이 지나면 자동으로 응급 호출을 진행한다.
+* 사용자가 직접 응급 호출 버튼으로 응급 호출 가능
 ## 💻 Code
 <details>
 <summary>AlarmActivity.java</summary>
