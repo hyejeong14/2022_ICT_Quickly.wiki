@@ -1,7 +1,8 @@
 # ⌛ Search-hospital
 
 ## ✔ 주변 병원 검색
-
+* 위치정보를 확인하기 위해 Google Developers Console 사이트에 프로젝트 생성
+* Places API Web Service를 사용하여 Google Map에 현재 위치 기준 반경 1km 병원 표시
 
 ## 💻 Code
 <details>
