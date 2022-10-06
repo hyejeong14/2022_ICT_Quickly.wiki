@@ -116,7 +116,7 @@ public class Login extends AppCompatActivity {
     }
 }
 ```
-
+</details>
 <details>
 <summary>LoginRequest.java</summary>
 
@@ -150,7 +150,7 @@ public class LoginRequest extends StringRequest {
     }
 
 }```
-
+</details>
 ## 📷 View
 <details>
 <summary>Image</summary>
