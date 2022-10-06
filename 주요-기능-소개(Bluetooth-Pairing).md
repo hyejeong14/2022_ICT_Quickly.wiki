@@ -1,7 +1,8 @@
 # ⌛ Bluetooth-Pairing
 
 ## ✔ 페어링
-* 
+* 메인화면에서 페어링 버튼을 통해 근처에 있는 블루투스를 연결
+* Arduino와 연결할 수 있는 소스코드 작성
 
 ## 💻 Code
 <details>
