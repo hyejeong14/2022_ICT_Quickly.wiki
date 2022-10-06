@@ -624,3 +624,7 @@ public class SearchHospital extends AppCompatActivity
 ## 📷 View
 <details>
 <summary>Image</summary>
+
+<p>
+<img src = "" height = "680px" width = "300px")
+</p>
