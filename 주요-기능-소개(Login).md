@@ -159,4 +159,4 @@ public class LoginRequest extends StringRequest {
 <details>
 <summary>Image</summary>
 
-![image](https://user-images.githubusercontent.com/93397687/194195497-8f566936-6455-4842-a295-a37f343affe4.png)
+![KakaoTalk_20221005_205616708_05](https://user-images.githubusercontent.com/93397687/194198660-a62decef-15d1-4ace-80de-22a056ca57ed.jpg)
