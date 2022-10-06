@@ -5,19 +5,13 @@
 
 ## 💻 Code
 <details>
-<summary>Login.java</summary>
+<summary>in MainActivity.java</summary>
 
 ```
 
 ```
 </details>
-<details>
-<summary>LoginRequest.java</summary>
 
-```
-
-```
-</details>
 
 ## 📷 View
 <details>
